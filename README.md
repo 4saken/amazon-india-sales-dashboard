@@ -41,4 +41,4 @@ This project delivers an executive management dashboard for Manoj to present to 
 ## 9. Limitations
 - Figures reflect the provided dataset without ad spend, refund-fee adjustments, or live inventory costs.
 - Verify `Final_Dashboard` in `dashboard/Amazon_India_Dashboard.xlsx` before grading so all visuals and linked KPI cards render cleanly alongside the exports.
-- 
+  
